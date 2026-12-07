@@ -42,7 +42,7 @@ ORCID: [0009-0001-9465-8350](https://orcid.org/0009-0001-9465-8350){:target="_bl
 
 <div style="clear: both;"></div>
 
-<img alt="Fotografía de Ángel Gutiérrez Escobedo" src="{{ site.baseurl }}/assets/img/FotoAngelGutierrez.jpg" style="float:left;width:200px;padding-right:20px;">
+<img alt="Fotografía de Ángel Gutiérrez Escobedo" src="{{ site.baseurl }}/assets/img/FotoAngelGutierrez.jpg" style="float:left;width:200px;padding-right:20px;">. 
 **Ángel Gutiérrez Escobedo** Doctorante en Ciencias Sociales, Maestro en Filosofía y Licenciado en Derecho por la [Universidad de Guanajuato](https://www.ugto.mx/){:target="_blank"}. Temas de interés: Filosofía de la Ciencia, Historia de las Ciencias Sociales.
 
 Facebook: [Ángel Gutiérrez Escobedo](https://www.facebook.com/angel.gutierrezescobedo/){:target="_blank"}  
