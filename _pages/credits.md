@@ -44,7 +44,7 @@ Email: [alancolinarce@uvic.ca](mailto:alancolinarce@uvic.ca)
 ## Actualización del sitio Luhmann 5.0  
 
 <img src="{{ site.baseurl }}/assets/img/FotoRicardoBecerrilv.jpg" style="float:left;width:200px;padding-right:20px;">
-**Ricardo Becerril Valdes** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Sociología Rural y Sociología Organizacional.
+**Ricardo Becerril Valdés** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Sociología Rural y Sociología Organizacional.
 
 Correo: [rbecerrilv002@alumno.uaemex.mx](mailto:rbecerrilv002@alumno.uaemex.mx) 
 
@@ -87,7 +87,7 @@ Instagram: [@hill_babayaga](https://www.instagram.com/hill_babayaga?igsh=MTZpcjI
 <div style="clear: both;"></div>  
 
 <img src="{{ site.baseurl }}/assets/img/FotoKarinaLedezma.jpeg" style="float:left;width:200px;padding-right:20px;">
-**Karina Ledezma Diaz** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Sociología Urbana, Sociología de la Salud y Políticas Públicas.
+**Karina Ledezma Díaz** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Sociología Urbana, Sociología de la Salud y Políticas Públicas.
 
 Instagram: [@ldkarii_](https://www.instagram.com/ldkarii_?igsh=ZTI2aXJ5bGsyMG16)
 
@@ -173,7 +173,7 @@ La actualización 4.0 de este sitio se realizó en el marco del curso ***Algorit
 ## Actualización del sitio Luhmann 3.0
 
 <img src="{{ site.baseurl }}/assets/img/FotoLizethRobles.jpg" style="float:left;width:200px;padding-right:20px;">
-**Lizeth Robles Benitez** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Estudios latinoamericanos, Sociología Constructivista, Movimientos sociales y reincersión social.
+**Lizeth Robles Benítez** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Estudios latinoamericanos, Sociología Constructivista, Movimientos sociales y reincersión social.
 
 Instagram: [@lizeth_roblesb](https://www.instagram.com/lizeth_roblesb?igsh=MWNpcmxwcWNoeGV5bw==)
 
@@ -190,7 +190,7 @@ Instagram: [@lizeth_roblesb](https://www.instagram.com/lizeth_roblesb?igsh=MWNpc
 <div style="clear: both;"></div>
 
 <img src="{{ site.baseurl }}/assets/img/FotoAndreaDesireeCruz.jpg" style="float:left;width:200px;padding-right:20px;">
-**Andrea Desiree Cruz Rodriguez** Estudiante de Sociología en la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Software aplicado a las ciencias sociales, metodología cualitativa, estudios fenomenológicos y Sociología urbana.
+**Andrea Desiree Cruz Rodríguez** Estudiante de Sociología en la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Software aplicado a las ciencias sociales, metodología cualitativa, estudios fenomenológicos y Sociología urbana.
 
 Facebook: [Andrea Cruz](https://www.facebook.com/profile.php?id=61554794530694&mibextid=JRoKGi)
 
@@ -258,7 +258,7 @@ Instagram: [@eriksalazarrosas](https://www.instagram.com/eriksalazarrosas/)
 <div style="clear: both;"></div>
 
 <img src="{{ site.baseurl }}/assets/img/FotoEstefaniaCaamal.jpeg" style="float:left;width:200px;padding-right:20px;">
-**Estefania Caamal Esquivel** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Desarrollo e inclusión social.
+**Estefanía Caamal Esquivel** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Desarrollo e inclusión social.
 
 Twitter: [@EstefaniaCaamal1](https://twitter.com/EstefanaCaamal1?t=b8Cnqfc3dREzS8KoUMD9dA&s=09)
 
@@ -293,7 +293,7 @@ Twitter: [@aeonfers](https://twitter.com/aeonfers)
 <div style="clear: both;"></div>
 
 <img src="{{ site.baseurl }}/assets/img/FotoMontserratHS.jpg" style="float:left;width:200px;padding-right:20px;">
-**Monserrat Hernández Santibañez** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Sociología de las emociones, reinserción social, activismo social, estudios de género, movimientos sociales y justicia social.
+**Monserrat Hernández Santibáñez** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Sociología de las emociones, reinserción social, activismo social, estudios de género, movimientos sociales y justicia social.
 
 <div style="clear: both;"></div>
 
@@ -330,7 +330,7 @@ Twitter: [@Anna_Laura04](https://twitter.com/Anna_Laura04?t=3W1kdnvinmBgMkuXLJIU
 <div style="clear: both;"></div>
 
 <img src="{{ site.baseurl }}/assets/img/FotoMontserratValdez.jpg" style="float:left;width:200px;padding-right:20px;">
-**Montserrat Váldez Reynaga** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Amor romántico y emociones.
+**Montserrat Valdés Reynaga** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Amor romántico y emociones.
 
 <div style="clear: both;"></div>
 
@@ -356,7 +356,7 @@ Twitter: [@ZepedaKay](https://twitter.com/ZepedaKay?t=xrANulZXrEc0YMPEG72xMw&s=0
 <div style="clear: both;"></div>
 
 <img src="{{ site.baseurl }}/assets/img/FotoIsabelColin.jpg" style="float:left;width:200px;padding-right:20px;">
-**Isabel Colin Torres** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Feminismo y Arte
+**Isabel Colín Torres** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Feminismo y Arte
 
 ORCID: [0000-0002-8563-9545](https://orcid.org/0000-0002-8563-9545)
 Twitter: [@ORuusu](https://twitter.com/ORuusu)
@@ -421,7 +421,7 @@ Twitter: [@SandraZamora22](https://twitter.com/SandraZamora22)
 <div style="clear: both;"></div>
 
 <img src="{{ site.baseurl }}/assets/img/FotoMariaAranzaRomero.jpg" style="float:left;width:200px;padding-right:20px;">
-**Maria Aranza Romero Serralde** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Estudios Latinoamericanos, Feminismo Decolonial
+**María Aranza Romero Serralde** Estudiante de Sociología de la Facultad de Ciencias Políticas y Sociales de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/). Temas de interés: Estudios Latinoamericanos, Feminismo Decolonial
 
 Twitter: [@v__a__n__](https://twitter.com/@v__a__n__)
 
