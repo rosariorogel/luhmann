@@ -41,7 +41,7 @@ Email: [alancolinarce@uvic.ca](mailto:alancolinarce@uvic.ca)
 
 <div style="clear: both;"></div>
 
-## Coordinación COIL
+### Coordinación COIL
 
 <img alt="Fotografía de Gabriel Vélez-Cuartas" src="{{ site.baseurl }}/assets/img/FotoGabrielVelez.jpeg" style="float:left;width:200px;padding-right:20px;">
 **Gabriel Vélez-Cuartas** Profesor Asociado del Departamento de Sociología de la [Universidad de Antioquia](https://www.udea.edu.co/), Coordinador del CoLaV, Colaboratorio de Vinculación para las Ciencias Sociales Computacionales.
