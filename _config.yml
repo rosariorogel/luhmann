@@ -10,7 +10,7 @@ url: https://rosariorogel.net
 baseurl: /luhmann
 
 # Name of website
-title: "Luhmann 5.0"
+title: "Luhmann en Web"
 
 
 # Your name to show in the footer
@@ -195,7 +195,7 @@ date_format: "%B %-d, %Y"
 # --- You don't need to touch anything below here (but you can if you want) --- #
 
 # Output options (more information on Jekyll's site)
-timezone: "America/Toronto"
+timezone: "America/Mexico_City"
 markdown: kramdown
 highlighter: rouge
 permalink: /:year-:month-:day-:title/
