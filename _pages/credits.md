@@ -53,7 +53,7 @@ ORCID: [0000-0003-2350-4650](https://orcid.org/0000-0003-2350-4650)
 
 ORCID: [0000-0001-6537-2399](https://orcid.org/0000-0001-6537-2399)  
 
-<div style="clear: both;"></div>
+<div style="clear: both;"></div>  
 
 ## Actualización del sitio Luhmann 5.0  
 
