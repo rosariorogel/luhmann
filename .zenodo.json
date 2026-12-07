@@ -1,112 +1,85 @@
 {
-  "title": "Luhmann en Web 5.0",
+  "title": "Luhmann en Web",
+  "description": "<p><strong>Recurso Educativo Abierto</strong> (REA) en español, dedicado al estudio de la Teoría de Sistemas Sociales de Niklas Luhmann.</p><p>Nació como herramienta pedagógica relacionada con el curso \"Complejidad y Teoría de Sistemas\" de la Licenciatura en Sociología de la Universidad Autónoma del Estado de México en 2022, y se actualiza cada año con el trabajo del estudiantado.</p><p>A partir de la versión 4.0 participan también estudiantes del curso COIL \"Algoritmos, Sistemas Sociales y Decisión\", impartido en colaboración con la Universidad de Antioquia (Colombia) y la Universidade Federal de Pernambuco (Brasil). Sitio en vivo: https://rosariorogel.net/luhmann/</p><p>Proyecto desarrollado desde la Facultad de Ciencias Políticas y Sociales de la Universidad Autónoma del Estado de México. Quienes han colaborado en las distintas versiones figuran como colaboradores de este registro; los créditos completos por generación están en https://rosariorogel.net/luhmann/credits</p>",
   "upload_type": "lesson",
   "license": "cc-by-4.0",
-  "creators": [
-    {
-      "name": "Rogel-Salazar, Rosario",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "Godínez Sánchez, Leonardo",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "Montalvo, Regina"
-    },
-    {
-      "name": "Ramírez Palma, Brenda"
-    },
-    {
-      "name": "Guzmán Blanco, Marisol"
-    },
-    {
-      "name": "Zepeda, Kay"
-    },
-    {
-      "name": "Sánchez Hernández, Mariana",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "Caamal, Estefania"
-    },
-    {
-      "name": "Obando Navarro, Guillermo"
-    },
-    {
-      "name": "López Rangel, Diego Alejandro"
-    },
-    {
-      "name": "Gutiérrez Roa, Oswaldo Rafael"
-    },
-    {
-      "name": "Aguilar Hernández, Liz",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "Galván, Mariana"
-    },
-    {
-      "name": "Arias Robles, Daniela",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "Salazar Rosas, Erik",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "Andrea Fernanda"
-    },
-    {
-      "name": "Colin Torres, Isabel",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "Rosenblum, Brian"
-    },
-    {
-      "name": "Cano Francisco, Emmanuel"
-    },
-    {
-      "name": "Morales, Jocelyn"
-    },
-    {
-      "name": "Estrada Cuenca, Alexia",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "Ana Laura"
-    },
-    {
-      "name": "Álvarez Robles, Andrea Monserrat",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "Celaya Morales, Miguel Angel",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "Roveglia Jimenez, Susana",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "Cruz-Rodríguez, Andrea Desiree"
-    },
-    {
-      "name": "Vargas Quintero, María Fernanda"
-    },
-    {
-      "name": "Gómez-Segura, Karla",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    },
-    {
-      "name": "González, Fernanda"
-    },
-    {
-      "name": "Orozco Zuazo, Ana Lucia",
-      "affiliation": "Universidad Autónoma del Estado de México"
-    }
-  ],
   "language": "spa",
-  "notes": "Contenidos educativos bajo CC BY 4.0 (véase LICENSE). El código del sitio se basa en la plantilla Beautiful Jekyll, de Dean Attali, bajo licencia MIT (véase LICENSE-CODE)."
+  "creators": [
+    {"name": "Rogel-Salazar, Rosario", "affiliation": "Universidad Autónoma del Estado de México", "orcid": "0000-0002-6018-0635"},
+    {"name": "Rosenblum, Brian", "affiliation": "University of Kansas", "orcid": "0000-0002-2973-8901"},
+    {"name": "Colín-Arce, Alan", "affiliation": "University of Victoria", "orcid": "0000-0002-0437-7193"},
+    {"name": "Vélez-Cuartas, Gabriel", "affiliation": "Universidad de Antioquia", "orcid": "0000-0003-2350-4650"},
+    {"name": "Stamford da Silva, Artur", "affiliation": "Universidade Federal de Pernambuco", "orcid": "0000-0001-6537-2399"}
+  ],
+  "contributors": [
+    {"name": "Aguilar Hernández, Lizbeth", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Alejandre Aguilar, Aarón", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Alonzo González, Rosa María", "affiliation": "Universidad Autónoma de Baja California", "type": "ProjectMember"},
+    {"name": "Álvarez Robles, Andrea Monserrat", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Arias Robles, Daniela", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Becerril Pedraza, Adilene", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Becerril Valdés, Ricardo", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Caamal Esquivel, Estefanía", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Cano Francisco, Emmanuel", "affiliation": "Universidad Autónoma del Estado de México; Universidad Nacional Autónoma de México", "type": "ProjectMember"},
+    {"name": "Celaya Morales, Miguel Ángel", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Chacón García, Alexia", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Colín Torres, Isabel", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember", "orcid": "0000-0002-8563-9545"},
+    {"name": "Corona Mercado, Iván", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Corona Nava, Adriana", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Cruz Alcalá, Leonardo", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Cruz Rodríguez, Andrea Desiree", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Cura Lara, Aranza", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Estrada Cuenca, Alexia", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Flores Arroyo, Alan", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Flores Ortega, Brayan Ismael", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Galván Arellano, Mariana", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Garduño Terrón, Jimena Dafne", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Gil Gutiérrez, Ángel Alejandro", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Godínez Sánchez, Leonardo", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Gómez Segura, Karla", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "González López, Óscar Giovanni", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "González Paulino, María Fernanda", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Gutiérrez Escobedo, Ángel", "affiliation": "Universidad de Guanajuato", "type": "ProjectMember", "orcid": "0009-0007-1278-0373"},
+    {"name": "Guzmán Blanco, Marisol", "affiliation": "Universidad Autónoma del Estado de México; Universidad Nacional Autónoma de México", "type": "ProjectMember"},
+    {"name": "Hernández Jiménez, Andrea Fernanda", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember", "orcid": "0009-0001-5750-1362"},
+    {"name": "Hernández Sánchez, Thania", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Hernández Santibáñez, Monserrat", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Jiménez Ocampo, Zuri Yael", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Ledezma Díaz, Karina", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "León Piña, Ana Laura", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "López Rangel, Diego Alejandro", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Martínez Reyes, Magally", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Mondragón Lara, Paulina", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Montalvo González, Regina Elizabeth", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Mora Díaz, Mariana", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Mora Hernández, Ximena Yulissa", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Morales Flores, Laura Areli", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Morales Osorio, Jocelyn Isis", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Obando Navarro, Guillermo", "affiliation": "Universidad de Nariño", "type": "ProjectMember", "orcid": "0009-0001-9465-8350"},
+    {"name": "Olivares Pulido, Rodolfo Porfirio", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Orozco Zuazo, Ana Lucía", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Ramírez Palma, Brenda", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Ramírez Zamora, Sandra", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Robles Benítez, Lizeth", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Rojo Nápoles, Andrea Teresa", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Romero Contreras, Priscila", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Romero Jarra, Luis Fernando", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Romero Serralde, María Aranza", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Rosales Reyes, Celeste Jacqueline", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Roveglia Jiménez, Susana", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Salazar Rosas, Erik", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Sánchez Hernández, Mariana", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Torres Martínez, Roberto Samuel", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Turín García, Ximena", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Valdés Reynaga, Montserrat", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Vargas Gómez, Fátima Paola", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Vargas Quintero, María Fernanda", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Ventolero, Fanny", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"},
+    {"name": "Zepeda Franco, Kay", "affiliation": "Universidad Autónoma del Estado de México", "type": "ProjectMember"}
+  ],
+  "keywords": ["Niklas Luhmann", "Teoría de Sistemas Sociales", "Recursos Educativos Abiertos", "Sociología", "COIL", "OER"],
+  "related_identifiers": [
+    {"identifier": "https://rosariorogel.net/luhmann/", "relation": "isSupplementTo"}
+  ],
+  "notes": "Contenidos educativos bajo CC BY 4.0 (véase LICENSE), salvo indicación contraria en recursos específicos. El código del sitio se basa en la plantilla Beautiful Jekyll, de Dean Attali, bajo licencia MIT (véase LICENSE-CODE)."
 }
