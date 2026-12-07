@@ -40,4 +40,4 @@ La teoría de sistemas sociales puede ser compleja; aprenderla no tiene por qué
 
 *Luhmann en Web*, de Rosario Rogel-Salazar, Brian Rosenblum, Alan Colín-Arce, Gabriel Vélez-Cuartas y Artur Stamford da Silva, se distribuye bajo una [Licencia Creative Commons Atribución 4.0 Internacional](https://creativecommons.org/licenses/by/4.0/deed.es){:target="_blank" rel="license noopener"}.
 
-Cómo citar: Rogel-Salazar, R., Rosenblum, B., Colín-Arce, A., Vélez-Cuartas, G., & Stamford da Silva, A. (2026). *Luhmann en Web* [Recurso educativo abierto]. Zenodo. [https://doi.org/10.5281/zenodo.20633061](https://doi.org/10.5281/zenodo.20633061){:target="_blank" rel="noopener"}  
+**Cómo citar:** Rogel-Salazar, R., Rosenblum, B., Colín-Arce, A., Vélez-Cuartas, G., & Stamford da Silva, A. (2026). *Luhmann en Web* [Recurso educativo abierto]. Zenodo. [https://doi.org/10.5281/zenodo.20633061](https://doi.org/10.5281/zenodo.20633061){:target="_blank" rel="noopener"}  
