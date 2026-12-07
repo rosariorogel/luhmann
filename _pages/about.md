@@ -1,19 +1,17 @@
 ---
 layout: page
 title: Acerca de
-subtitle: Qué es Luhmann 5.0
+subtitle: Qué es Luhmann en Web
 permalink: about
 ---
 
-# Acerca de Luhmann 5.0
+# Acerca de Luhmann en Web
 
-> *Versión actual: Luhmann 5.0 (junio de 2026)*  
+> *Versión actual: Luhmann 5.1 (diciembre de 2026)*  
 
-**Luhmann 5.0** es un Recurso Educativo Abierto dedicado al estudio de la teoría de sistemas sociales de Niklas Luhmann...
+**Luhmann en Web** es un Recurso Educativo Abierto (REA) dedicado al estudio de la teoría de sistemas sociales de Niklas Luhmann y a sus posibles lecturas contemporáneas: comunicación artificial, sociedad algorítmica, ciencia abierta, cultura digital y construcción colaborativa del conocimiento.
 
-**Luhmann 5.0** es un Recurso Educativo Abierto dedicado al estudio de la teoría de sistemas sociales de Niklas Luhmann y a sus posibles lecturas contemporáneas: comunicación artificial, sociedad algorítmica, ciencia abierta, cultura digital y construcción colaborativa del conocimiento.
-
-El proyecto nació como **Luhmann en Web** en 2022, una iniciativa desarrollada por estudiantes de Sociología de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/), en el marco del curso _Complejidad y Teoría de Sistemas_, impartido en la [Facultad de Ciencias Políticas y Sociales](https://fcpysuaemexoficial.wixsite.com/misitio).
+El proyecto nació en 2022, una iniciativa desarrollada por estudiantes de Sociología de la [Universidad Autónoma del Estado de México](https://www.uaemex.mx/), en el marco del curso _Complejidad y Teoría de Sistemas_, impartido en la [Facultad de Ciencias Políticas y Sociales](https://fcpysuaemexoficial.wixsite.com/misitio).
 
 Desde entonces, el sitio ha crecido como un espacio de aprendizaje colaborativo, curaduría académica, experimentación digital y producción de recursos educativos abiertos.
 
@@ -21,7 +19,7 @@ Desde entonces, el sitio ha crecido como un espacio de aprendizaje colaborativo,
 
 ## Qué ofrece este sitio
 
-Luhmann 5.0 reúne materiales introductorios, recursos visuales, bibliografía, ejercicios, archivos de citas, proyectos estudiantiles, experiencias internacionales y productos de conocimiento abierto.
+Luhmann en Web reúne materiales introductorios, recursos visuales, bibliografía, ejercicios, archivos de citas, proyectos estudiantiles, experiencias internacionales y productos de conocimiento abierto.
 
 Entre sus secciones principales se encuentran:
 
